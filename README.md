@@ -18,6 +18,7 @@ ollama pull phi3
 
 ## Run
 ```bash
-python cogify.pu
+python cogify.py
 ```
 Paste your tasks and enter again for a new line.
+
